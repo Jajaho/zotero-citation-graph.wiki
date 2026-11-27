@@ -1,9 +1,4 @@
-**Author:** Jakob Holz\
-**Date:** 27 November 2026\
-**Software version:** Citation Graph for Zotero [v0.78.4](https://github.com/Jajaho/zotero-citation-graph/releases/tag/v0.78.4)\
-**Revision:** 1, describing source revision [`ccf891a`](https://github.com/Jajaho/zotero-citation-graph/tree/v0.78.4) (tag `v0.78.4`)
-
-*This page describes the implementation in the version above. Later versions may differ; see the [revision history](#revision-history).*
+*This page describes the implementation as of source version [`ccf891a`](https://github.com/Jajaho/zotero-citation-graph/tree/v0.78.4) (tag `v0.78.4`). Later versions may differ; see the [revision history](./_history).*
 
 ---
 
@@ -142,7 +137,3 @@ The first factor is the share of members that use the term, and the second is an
 - V. D. Blondel, J.-L. Guillaume, R. Lambiotte, E. Lefebvre. *Fast unfolding of communities in large networks.* J. Stat. Mech. (2008) P10008. [doi:10.1088/1742-5468/2008/10/P10008](https://doi.org/10.1088/1742-5468/2008/10/P10008)
 - M. M. Kessler. *Bibliographic coupling between scientific papers.* American Documentation 14 (1963) 10–25. [doi:10.1002/asi.5090140103](https://doi.org/10.1002/asi.5090140103)
 - G. Salton, M. J. McGill. *Introduction to Modern Information Retrieval.* McGraw-Hill, 1983.
-
-## Revision history
-
-- **Revision 1** (27 November 2026, v0.78.4): First version.
