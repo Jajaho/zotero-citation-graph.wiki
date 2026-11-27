@@ -1,8 +1,11 @@
-| Author | Date | Software version | Document revision | Source revision |
-|---|---|---|---|---|
-| Jakob Holz | 27 November 2026 | Citation Graph for Zotero [v0.78.4](https://github.com/Jajaho/zotero-citation-graph/releases/tag/v0.78.4) | 1 | [`ccf891a`](https://github.com/Jajaho/zotero-citation-graph/tree/v0.78.4) (tag `v0.78.4`) |
+**Author:** Jakob Holz\
+**Date:** 27 November 2026\
+**Software version:** Citation Graph for Zotero [v0.78.4](https://github.com/Jajaho/zotero-citation-graph/releases/tag/v0.78.4)\
+**Revision:** 1, describing source revision [`ccf891a`](https://github.com/Jajaho/zotero-citation-graph/tree/v0.78.4) (tag `v0.78.4`)
 
 *This page describes the implementation in the version above. Later versions may differ; see the [revision history](#revision-history).*
+
+---
 
 The **Subfield** facet (*Colour by → Subfield*, the `subfield:` filter, and the subfield counts in the gap list) groups the papers of a graph by the literature they cite. No subfield is assigned by hand, and none is taken from Zotero's collections, tags or an external classification. Instead, the plugin computes the subfields in three stages:
 
@@ -142,6 +145,4 @@ The first factor is the share of members that use the term, and the second is an
 
 ## Revision history
 
-| Revision | Date | Software version | Changes |
-|---|---|---|---|
-| 1 | 27 November 2026 | v0.78.4 | First version. |
+- **Revision 1** (27 November 2026, v0.78.4): First version.
