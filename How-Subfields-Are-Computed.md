@@ -109,7 +109,7 @@ The term set $`T(p)`$ of a paper contains its retained tokens and every pair of 
 The score of term $`t`$ for community $`c`$ is
 
 ```math
-\operatorname{score}_c(t) \;=\; \frac{f_c(t)}{n_c} \cdot \ln\!\left( 1 + \frac{D}{\mathrm{df}(t)} \right).
+\mathrm{score}_c(t) \;=\; \frac{f_c(t)}{n_c} \cdot \ln\!\left( 1 + \frac{D}{\mathrm{df}(t)} \right).
 ```
 
 The first factor is the share of members that use the term, and the second is an inverse document frequency. A high score thus requires a term to be common inside the community and uncommon outside it. In a community with $`n_c \ge 4`$, a term must occur in at least two titles; otherwise it describes one paper rather than the community.
