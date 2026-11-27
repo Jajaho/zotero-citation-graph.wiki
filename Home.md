@@ -11,8 +11,6 @@
 [![Zotero 10+](https://img.shields.io/badge/Zotero-10+-CC2936)](https://www.zotero.org/download/)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](https://github.com/Jajaho/zotero-citation-graph/blob/main/LICENSE)
 
-<img src="https://raw.githubusercontent.com/Jajaho/zotero-citation-graph/main/docs/media/trailer-studio.gif" width="880" alt="A Zotero collection's citation graph rising out of the Zotero window, then zooming in, lighting up one paper's citations, and listing the works the collection cites but does not hold">
-
 </div>
 
 This wiki goes into more depth than the README. It explains how the plugin finds citations and what it does and doesn't send over the network. The README is still the place to start, and the design notes and benchmarks live in the repository. Every document is linked below.
