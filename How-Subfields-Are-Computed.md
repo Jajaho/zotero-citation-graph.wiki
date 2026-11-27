@@ -1,10 +1,16 @@
+| Author | Date | Software version | Document revision | Source revision |
+|---|---|---|---|---|
+| Jakob Holz | 27 November 2026 | Citation Graph for Zotero [v0.78.4](https://github.com/Jajaho/zotero-citation-graph/releases/tag/v0.78.4) | 1 | [`ccf891a`](https://github.com/Jajaho/zotero-citation-graph/tree/v0.78.4) (tag `v0.78.4`) |
+
+*This page describes the implementation in the version above. Later versions may differ; see the [revision history](#revision-history).*
+
 The **Subfield** facet (*Colour by → Subfield*, the `subfield:` filter, and the subfield counts in the gap list) groups the papers of a graph by the literature they cite. No subfield is assigned by hand, and none is taken from Zotero's collections, tags or an external classification. Instead, the plugin computes the subfields in three stages:
 
 1. **Bibliographic coupling.** Pairs of papers are weighted by how much of their reference lists they share.
 2. **Community detection.** The weighted graph is partitioned with the Louvain method.
 3. **Labelling.** Each community is named after title terms that characterise it.
 
-All three stages run locally, with no network access. The implementation is in [`addon/content/graphCluster.js`](https://github.com/Jajaho/zotero-citation-graph/blob/main/addon/content/graphCluster.js) and its caller, `clusters()` in [`addon/content/graph.js`](https://github.com/Jajaho/zotero-citation-graph/blob/main/addon/content/graph.js).
+All three stages run locally, with no network access. The implementation is in [`addon/content/graphCluster.js`](https://github.com/Jajaho/zotero-citation-graph/blob/v0.78.4/addon/content/graphCluster.js) and its caller, `clusters()` in [`addon/content/graph.js`](https://github.com/Jajaho/zotero-citation-graph/blob/v0.78.4/addon/content/graph.js).
 
 ## Input
 
@@ -133,3 +139,9 @@ The first factor is the share of members that use the term, and the second is an
 - V. D. Blondel, J.-L. Guillaume, R. Lambiotte, E. Lefebvre. *Fast unfolding of communities in large networks.* J. Stat. Mech. (2008) P10008. [doi:10.1088/1742-5468/2008/10/P10008](https://doi.org/10.1088/1742-5468/2008/10/P10008)
 - M. M. Kessler. *Bibliographic coupling between scientific papers.* American Documentation 14 (1963) 10–25. [doi:10.1002/asi.5090140103](https://doi.org/10.1002/asi.5090140103)
 - G. Salton, M. J. McGill. *Introduction to Modern Information Retrieval.* McGraw-Hill, 1983.
+
+## Revision history
+
+| Revision | Date | Software version | Changes |
+|---|---|---|---|
+| 1 | 27 November 2026 | v0.78.4 | First version. |
