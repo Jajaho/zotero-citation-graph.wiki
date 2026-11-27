@@ -37,6 +37,7 @@ The full walkthrough, with GIFs, is in the README:
 |---|---|
 | 📖 [Offline Referencing Strategies](Offline-Referencing-Strategies) | The five ways the plugin reads citations out of your PDFs, what each one catches and how sure it is |
 | 🔒 [Privacy and Network Use](Privacy-and-Network-Use) | What stays on your machine (everything, by default) and what goes to OpenAlex when you turn it on |
+| 🧭 [How Subfields Are Computed](How-Subfields-Are-Computed) | How the *Subfield* colouring and filter group papers: bibliographic coupling, Louvain communities, and term-based labels |
 | 👻 [External references](https://github.com/Jajaho/zotero-citation-graph/blob/main/docs/external-references.md) | Design note on outside references: naming them, counting citations, adding them to Zotero, caching |
 
 ## Contribute

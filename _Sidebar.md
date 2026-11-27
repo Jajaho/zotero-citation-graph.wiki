@@ -3,6 +3,7 @@
 **Wiki**
 - [Offline Referencing Strategies](Offline-Referencing-Strategies)
 - [Privacy and Network Use](Privacy-and-Network-Use)
+- [How Subfields Are Computed](How-Subfields-Are-Computed)
 
 **Using the plugin**
 - [README](https://github.com/Jajaho/zotero-citation-graph#readme)
